@@ -1,0 +1,1 @@
+# projeto-02-supabase-react-native
