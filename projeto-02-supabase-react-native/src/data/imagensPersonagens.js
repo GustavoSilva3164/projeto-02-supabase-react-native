@@ -1,0 +1,20 @@
+export const imagensPersonagens = {
+  Aoba: require('../../assets/personagens/Aoba.png'),
+  Arabelle: require('../../assets/personagens/Arabelle.png'),
+  Bari: require('../../assets/personagens/Bari.png'),
+  Beth: require('../../assets/personagens/beth.png'),
+  Bianca: require('../../assets/personagens/bianca.png'),
+  Craig: require('../../assets/personagens/craig.png'),
+  Eleanor: require('../../assets/personagens/eleanor.png'),
+  'Future Princess': require('../../assets/personagens/future_princess.png'),
+  Gabriela: require('../../assets/personagens/gabriela.png'),
+  Garam: require('../../assets/personagens/garam.png'),
+  Lilith: require('../../assets/personagens/lilith.png'),
+  Marina: require('../../assets/personagens/Marina.png'),
+  Miya: require('../../assets/personagens/Miya.png'),
+  Nari: require('../../assets/personagens/Nari.png'),
+  Oghma: require('../../assets/personagens/oghma.png'),
+  Plitvice: require('../../assets/personagens/plitvice.png'),
+  'Beth 6★': require('../../assets/personagens/beth6.png'),
+  'Gabriela 6★': require('../../assets/personagens/gabriela6.png')
+}
